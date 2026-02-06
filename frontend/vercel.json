@@ -1,0 +1,13 @@
+{
+  "buildCommand": "cd frontend && npm run build",
+  "outputDirectory": "frontend/.next",
+  "installCommand": "cd frontend && npm install",
+  "framework": "nextjs",
+  "env": {
+    "NEXT_PUBLIC_COMPANY_NAME": "Incyte Uganda",
+    "NEXT_PUBLIC_COMPANY_SLOGAN": "Home of Quality",
+    "NEXT_PUBLIC_CEO_NAME": "Patrick Musaazi",
+    "NEXT_PUBLIC_PHONE": "+256 705 298449",
+    "NEXT_PUBLIC_EMAIL": "info@incyteuganda.com"
+  }
+}
